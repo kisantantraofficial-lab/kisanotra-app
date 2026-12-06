@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b4b34">
+<title>Welcome to KISANOTRA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0b4b34;--deep:#073b2a;--leaf:#91df55;--gold:#ffb800;--cream:#fff4d6;--bg:#f2f7f1;--ink:#183c2b;--muted:#738579;--line:#e5eee4}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;background:#e5eee7;color:var(--ink);font-family:'DM Sans','Noto Sans Devanagari',sans-serif}.app{max-width:460px;min-height:100vh;margin:auto;background:var(--bg);position:relative;box-shadow:0 12px 45px #073b2a20;padding-bottom:82px}.hidden{display:none!important}button{font:inherit;cursor:pointer}.header{background:linear-gradient(135deg,var(--green),#126442);color:var(--cream);padding:12px 16px 18px;border-radius:0 0 25px 25px;position:sticky;top:0;z-index:5;box-shadow:0 5px 16px #073b2a22}.toprow{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.location{border:0;background:transparent;color:#c8f19f;font-size:11px;font-weight:700;padding:5px 0}.menu{width:38px;height:36px;border:1px solid #ffffff35;border-radius:11px;background:#073b2a;color:white;font-size:20px}.brandrow{display:flex;align-items:center;gap:10px}.logo{width:43px;height:43px;flex:none;background:#073b2a;border:1px solid #91df5560;border-radius:13px;display:grid;place-items:center}.logo svg{width:34px;height:34px}.welcome{font-size:20px;font-weight:800;letter-spacing:-.5px;line-height:1.2;color:#fff4d6}.welcome span{color:var(--leaf)}.tagline{font-size:10px;color:#d9ebd8;margin-top:4px}.main{padding:14px 13px 20px}.weather{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;box-shadow:0 4px 14px #0b4b340b;margin-bottom:17px}.weatherleft{display:flex;align-items:center;gap:9px}.sun{font-size:34px}.temp{font-size:24px;font-weight:800;color:#142f22;line-height:1}.weather small{font-size:10px;color:var(--muted)}.weatherbtn{border:0;border-radius:12px;background:var(--green);color:white;padding:9px 11px;font-size:10px;font-weight:800}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:3px 2px 10px}.sectionhead h2{font-size:14px;margin:0;color:var(--green);font-weight:800}.sectionhead span{font-size:10px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.tile{min-height:112px;border:1px solid #e6eee5;border-radius:17px;padding:10px 5px 9px;background:white;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;box-shadow:0 3px 10px #0b4b340a;transition:transform .15s,box-shadow .15s}.tile:active{transform:scale(.96)}.tileart{width:55px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:29px;box-shadow:inset 0 1px 0 #ffffffa8}.t-green{background:#e3f5e5}.t-gold{background:#fff2d7}.t-blue{background:#e4f2fb}.t-pink{background:#ffeded}.t-purple{background:#f0eaff}.t-mint{background:#e1f5ef}.hi{font-size:11px;line-height:1.25;font-weight:800;color:#244532}.en{font-size:9px;line-height:1.2;color:#829087;font-weight:600}.updates-box{margin-top:15px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:13px;box-shadow:0 4px 14px #0b4b340a}.update-card{background:#f8fbf8;border:1px solid #dce9dc;border-radius:12px;padding:10px 12px;margin-top:8px}.update-title{font-size:12px;font-weight:800;color:var(--green);margin-bottom:4px}.update-desc{font-size:11px;line-height:1.5;color:#33483b;white-space:pre-line}.banner{margin-top:15px;border-radius:18px;padding:14px;color:white;background:linear-gradient(110deg,#13833d,#0b4b34);display:flex;align-items:center;justify-content:space-between;overflow:hidden}.banner h3{margin:0 0 4px;font-size:15px}.banner p{margin:0;font-size:10px;color:#e4f4e4}.banner .art{font-size:42px}.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(460px,100%);height:72px;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center;z-index:8;padding-bottom:env(safe-area-inset-bottom)}.navitem{border:0;background:transparent;color:#829087;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9px;font-weight:700;min-width:55px}.navitem b{font-size:21px;line-height:1}.navitem.active{color:var(--green)}.backdrop{position:fixed;inset:0;background:#00190f88;z-index:20;display:none;align-items:flex-end;justify-content:center;padding:10px}.backdrop.show{display:flex}.modal{width:min(430px,100%);max-height:84vh;background:#fff;border-radius:22px;overflow:auto;box-shadow:0 15px 50px #00170d55}.modalhead{background:var(--green);color:var(--cream);padding:14px 16px;display:flex;justify-content:space-between;align-items:center}.modalhead h3{margin:0;font-size:15px}.close{border:0;border-radius:50%;width:29px;height:29px;background:#ffffff25;color:white;font-size:20px}.modalbody{padding:16px;font-size:12px;line-height:1.7;color:#526458;white-space:pre-line}.drawerback{position:fixed;inset:0;background:#00190f88;z-index:30;display:none;justify-content:flex-end}.drawerback.show{display:flex}.drawer{height:100%;width:min(320px,88%);background:white;overflow:auto}.drawerhead{background:var(--green);color:var(--cream);padding:20px}.drawerhead strong{font-size:17px}.draweritem{width:100%;padding:14px 17px;border:0;border-bottom:1px solid var(--line);background:white;text-align:left;font-size:13px;font-weight:700;color:var(--ink)}.langrow{display:flex;gap:8px;padding:13px 16px}.langrow button{flex:1;border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px;font-size:11px;font-weight:800}.langrow button.active{background:var(--green);color:white}.login{min-height:100vh;background:var(--green);padding:25px 19px;display:flex;flex-direction:column;justify-content:center;color:var(--cream)}.loginbrand{text-align:center;margin:15px 0 25px}.loginbrand .logo{width:85px;height:85px;margin:0 auto 13px;border-radius:24px}.loginbrand .logo svg{width:70px;height:70px}.loginbrand h1{margin:0;font-size:30px}.loginbrand p{font-size:12px;color:#d8ead9}.loginbox{background:white;color:var(--ink);padding:20px;border-radius:22px}.loginbox h2{margin:0 0 5px;color:var(--green);font-size:18px}.loginbox p{font-size:11px;color:#819087}.field{margin:13px 0}.field label{display:block;font-size:11px;font-weight:800;margin-bottom:6px}.field input{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;background:#f7faf6;font:inherit;font-size:13px}.submit{width:100%;border:0;border-radius:12px;background:var(--green);color:white;padding:13px;font-weight:800;margin-top:7px}.footnote{text-align:center;color:#c9dfcf;font-size:9px;margin-top:18px}@media(min-width:600px){body{padding:18px 0}.app{border-radius:25px;overflow:hidden;min-height:calc(100vh - 36px)}.header{position:relative}}
+</style></head>
+<body><div class="app">
+<section id="login" class="login"><div class="loginbrand"><div class="logo"><svg viewBox="0 0 120 120"><rect x="22" y="10" width="24" height="100" rx="12" fill="#ffb800"/><path d="M47 60C54 25 82 7 111 7C107 42 82 62 47 60Z" fill="#91df55"/><path d="M44 59L101 111" stroke="#fff4d6" stroke-width="19" stroke-linecap="round"/></svg></div><h1>Kisanotra</h1><p>आपकी खेती, आपका स्मार्ट साथी</p></div><div class="loginbox"><h2>किसान लॉगिन</h2><p>अपना नाम और मोबाइल नंबर दर्ज करें</p><form onsubmit="loginUser(event)"><div class="field"><label for="name">पूरा नाम</label><input id="name" required placeholder="अपना नाम लिखें" autocomplete="name"></div><div class="field"><label for="phone">मोबाइल नंबर</label><input id="phone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का नंबर"></div><button class="submit">आगे बढ़ें ➜</button></form></div><div class="footnote">© 2026 Kisanotra</div></section>
+<section id="home" class="hidden"><header class="header"><div class="toprow"><button class="location" onclick="changeLocation()">📍 <span id="location">स्थान चुनें</span>⌄</button><button class="menu" onclick="toggleDrawer(true)" aria-label="Open menu">☰</button></div><div class="brandrow"><div class="logo"><svg viewBox="0 0 120 120"><rect x="22" y="10" width="24" height="100" rx="12" fill="#ffb800"/><path d="M47 60C54 25 82 7 111 7C107 42 82 62 47 60Z" fill="#91df55"/><path d="M44 59L101 111" stroke="#fff4d6" stroke-width="19" stroke-linecap="round"/></svg></div><div><div class="welcome">Welcome to <span>KISANOTRA</span></div><div class="tagline">Smart farming • Better future</div></div></div></header>
+<main class="main"><div class="weather"><div class="weatherleft"><div class="sun">☀️</div><div><div class="temp">--°C</div><small id="weatherStatus">Live weather will appear here</small><br><small id="weatherPlace">Select your location</small></div></div><button class="weatherbtn" onclick="loadWeather()">7-Day Forecast ↗</button></div><div class="sectionhead"><h2>🌱 All Farming Features</h2><span>23 Features</span></div><div class="grid" id="featureGrid"></div>
+<div class="updates-box"><div class="sectionhead" style="margin-bottom:4px;"><h2>📢 ताज़ा अपडेट्स / मंडी भाव</h2><span>Live</span></div><div id="liveUpdatesBox"><small style="color:#738579;">अपडेट्स लोड हो रहे हैं...</small></div></div>
+<div class="banner"><div><h3>🌾 Kisanotra Smart Farming</h3><p>Useful information for every stage of farming.</p></div><div class="art">🚜🌱</div></div></main></section>
+<nav class="bottom hidden" id="bottomNav"><button class="navitem active" onclick="navHome()"><b>⌂</b>Home</button><button class="navitem" onclick="showSimple('Reports','Your farming reports will appear here.')"><b>▥</b>Reports</button><button class="navitem" onclick="showSimple('My Farm','Your farm details and crop records will appear here.')"><b>🌱</b>My Farm</button><button class="navitem" onclick="showFeature('chatbot')"><b>💬</b>Chatbot</button><button class="navitem" onclick="showProfile()"><b>👤</b>Profile</button></nav>
+<div class="backdrop" id="modalBackdrop" onclick="if(event.target===this)closeModal()"><div class="modal"><div class="modalhead"><h3 id="modalTitle">Feature</h3><button class="close" onclick="closeModal()">×</button></div><div class="modalbody" id="modalBody"></div></div></div>
+<div class="drawerback" id="drawerBackdrop" onclick="if(event.target===this)toggleDrawer(false)"><aside class="drawer"><div class="drawerhead"><strong>🌱 KISANOTRA</strong><p id="drawerName">किसान मित्र</p><small id="drawerPhone"></small></div><button class="draweritem" onclick="showProfile()">👤 My Profile</button><div class="langrow"><button class="active" id="hiBtn" onclick="setLang('hi')">हिंदी</button><button id="enBtn" onclick="setLang('en')">English</button></div><button class="draweritem" onclick="showSimple('Contact Us','Kisan Call Centre: 1800-180-1551')">☎️ Contact Us</button><button class="draweritem" onclick="showSimple('Terms & Conditions','Kisanotra provides general agricultural information. Verify important decisions with qualified local experts.')">📄 Terms & Conditions</button><button class="draweritem" onclick="logout()">↪ Logout</button></aside></div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script>
+const features=[
+['weather','मौसम','Weather','⛅','t-blue','आज का मौसम, तापमान, बारिश और हवा की जानकारी।','Weather forecast, temperature, rainfall and wind information.'],
+['mandi','मंडी भाव','Mandi Rates','📈','t-gold','नजदीकी मंडियों में फसलों के दैनिक भाव।','Daily crop prices and nearby mandi information.'],
+['schemes','सरकारी योजनाएँ','Government Schemes','🏛️','t-green','केंद्र और राज्य सरकार की कृषि योजनाएँ।','Central and state government agriculture schemes.'],
+['msp','फसल एमएसपी','Crop MSP','📊','t-blue','रबी और खरीफ फसलों के न्यूनतम समर्थन मूल्य।','Minimum Support Prices for Rabi and Kharif crops.'],
+['insurance','फसल बीमा','Crop Insurance','🛡️','t-mint','फसल बीमा और प्राकृतिक आपदा से सुरक्षा।','Crop insurance and protection against natural calamities.'],
+['seeds','बीज','Seeds','🌱','t-green','प्रमाणित बीज, किस्में और बीज दर।','Certified seeds, varieties and seed rates.'],
+['fertilizers','खाद व उर्वरक','Fertilizers','🧪','t-gold','यूरिया, DAP, NPK और पोषक तत्वों की जानकारी।','Guidance on Urea, DAP, NPK and nutrients.'],
+['soil','मिट्टी जाँच','Soil Testing','🪴','t-mint','मिट्टी का pH, पोषक तत्व और मृदा स्वास्थ्य।','Soil pH, nutrients and soil health information.'],
+['potato','आलू की खेती','Potato Farming','🥔','t-gold','आलू की किस्में, बुवाई, सिंचाई और रोग प्रबंधन।','Potato varieties, planting, irrigation and disease care.'],
+['rabi','रबी फसलें','Rabi Crops','🌾','t-green','गेहूँ, सरसों, चना और अन्य रबी फसलें।','Wheat, mustard, gram and other Rabi crops.'],
+['kharif','खरीफ फसलें','Kharif Crops','🌽','t-mint','धान, मक्का, बाजरा और खरीफ फसलें।','Paddy, maize, millet and other Kharif crops.'],
+['zaid','जायद फसलें','Zaid Crops','🍉','t-pink','तरबूज, खरबूजा, खीरा और गर्मी की फसलें।','Watermelon, muskmelon, cucumber and summer crops.'],
+['nursery','नर्सरी','Nursery','🪴','t-green','स्वस्थ पौध तैयार करना और नर्सरी प्रबंधन।','Healthy seedling production and nursery management.'],
+['icar','ICAR किस्में','ICAR Varieties','🏅','t-gold','ICAR द्वारा विकसित फसल किस्मों की जानकारी।','Crop varieties developed by ICAR institutes.'],
+['disease','रोग पहचान','Plant Disease Diagnosis','🍃','t-mint','फसलों में रोग के लक्षण और पहचान की जानकारी।','Crop disease symptoms and identification guidance.'],
+['insect','कीट नियंत्रण','Insect Control','🐛','t-green','माहू, सफेद मक्खी, सुंडी और अन्य कीट।','Identification and management of common crop pests.'],
+['protection','फसल सुरक्षा','Crop Protection','🛡️','t-blue','रोग, कीट और खरपतवार से फसल की सुरक्षा।','Protect crops from diseases, pests and weeds.'],
+['organic','जैविक खेती','Organic Farming','♻️','t-mint','वर्मीकम्पोस्ट और प्राकृतिक खेती के तरीके।','Vermicompost and natural farming practices.'],
+['tractor','ट्रैक्टर जानकारी','Tractor Information','🚜','t-gold','ट्रैक्टर मॉडल, HP और कृषि यंत्रों की जानकारी।','Tractor models, horsepower and farm equipment.'],
+['dealers','नजदीकी डीलर','Nearby Dealers','🏪','t-pink','खाद, बीज और कृषि यंत्र विक्रेताओं की जानकारी।','Find seed, fertilizer and farm equipment dealers.'],
+['camera','कैमरा स्कैन','Camera Scan','📷','t-blue','पत्ती या फसल की फोटो से समस्या की प्रारंभिक पहचान।','Preliminary crop issue identification from a photo.'],
+['chatbot','AI चैटबॉट','AI Chatbot','🤖','t-purple','खेती से जुड़े सवाल हिंदी या अंग्रेजी में पूछें।','Ask farming questions in Hindi or English.'],
+['callcenter','किसान कॉल सेंटर','Kisan Call Centre','☎️','t-green','कृषि सलाह के लिए किसान हेल्पलाइन।','Kisan helpline for agricultural guidance.']
+];
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCnISZ4FzClrLe_7NKHoef7dgr8BOm_iLc",
+  authDomain: "kisanotra-47e9e.firebaseapp.com",
+  databaseURL: "https://kisanotra-47e9e-default-rtdb.firebaseio.com",
+  projectId: "kisanotra-47e9e",
+  storageBucket: "kisanotra-47e9e.firebasestorage.app",
+  messagingSenderId: "581648469354",
+  appId: "1:581648469354:web:1478e2531debb1fb64a913"
+};
+
+if (!firebase.apps.length) {
+  firebase.initializeApp(firebaseConfig);
+}
+const rtdb = firebase.database();
+let latestUpdatesList = [];
+
+let lang='hi',farmer={name:'',phone:'',location:'अपना स्थान चुनें'};
+function renderFeatures(){const grid=document.getElementById('featureGrid');grid.innerHTML='';features.forEach(f=>{const b=document.createElement('button');b.className='tile';b.innerHTML=`<span class="tileart ${f[4]}">${f[3]}</span><span class="hi"></span><span class="en"></span>`;b.querySelector('.hi').textContent=f[1];b.querySelector('.en').textContent=f[2];b.onclick=()=>showFeature(f[0]);grid.appendChild(b)})}
+function loginUser(e){e.preventDefault();farmer.name=document.getElementById('name').value.trim();farmer.phone='+91 '+document.getElementById('phone').value.trim();document.getElementById('drawerName').textContent=farmer.name;document.getElementById('drawerPhone').textContent=farmer.phone;document.getElementById('login').classList.add('hidden');document.getElementById('home').classList.remove('hidden');document.getElementById('bottomNav').classList.remove('hidden');renderFeatures();renderLiveUpdates()}
+
+function renderLiveUpdates(){
+  const box=document.getElementById('liveUpdatesBox');
+  if(!box)return;
+  if(!latestUpdatesList.length){
+    box.innerHTML='<small style="color:#738579;">अभी कोई लाइव अपडेट नहीं है।</small>';
+    return;
+  }
+  box.innerHTML=latestUpdatesList.map(u=>`
+    <div class="update-card">
+      <div class="update-title">${escapeHtml(u.title||'')}</div>
+      <div class="update-desc">${escapeHtml(u.desc||'')}</div>
+    </div>
+  `).join('');
+}
+
+function escapeHtml(str){
+  return String(str).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+
+rtdb.ref('updates').on('value',(snap)=>{
+  const data=snap.val();
+  if(!data){
+    latestUpdatesList=[];
+  }else{
+    latestUpdatesList=Object.keys(data).reverse().map(k=>data[k]);
+  }
+  renderLiveUpdates();
+});
+
+function showFeature(id){
+  const f=features.find(x=>x[0]===id);
+  if(!f)return;
+  document.getElementById('modalTitle').textContent=lang==='hi'?f[1]+' / '+f[2]:f[2];
+  let baseText=(lang==='hi'?f[5]:f[6])+'\n\n'+(lang==='hi'?'यह फीचर API/Backend से जोड़ने के बाद लाइव जानकारी देगा।':'Live information will be available after API/Backend integration.');
+  if(latestUpdatesList.length){
+    const updatesText=latestUpdatesList.map(u=>`• ${u.title||''}: ${u.desc||''}`).join('\n\n');
+    baseText+='\n\n--- '+(lang==='hi'?'ताज़ा सेव किए गए अपडेट्स':'Latest Saved Updates')+' ---\n\n'+updatesText;
+  }
+  document.getElementById('modalBody').textContent=baseText;
+  openModal();
+}
+function showSimple(title,body){document.getElementById('modalTitle').textContent=title;document.getElementById('modalBody').textContent=body;toggleDrawer(false);openModal()}
+function showProfile(){toggleDrawer(false);showSimple('My Profile',`Name: ${farmer.name}\nMobile: ${farmer.phone}\nLocation: ${farmer.location}`)}
+function openModal(){document.getElementById('modalBackdrop').classList.add('show')}function closeModal(){document.getElementById('modalBackdrop').classList.remove('show')}
+function toggleDrawer(v){document.getElementById('drawerBackdrop').classList.toggle('show',v)}
+function changeLocation(){const v=prompt(lang==='hi'?'अपना जिला या शहर दर्ज करें:':'Enter your district or city:',farmer.location);if(v&&v.trim()){farmer.location=v.trim();document.getElementById('location').textContent=v.trim();document.getElementById('weatherPlace').textContent=v.trim()}}
+function setLang(v){lang=v;document.getElementById('hiBtn').classList.toggle('active',v==='hi');document.getElementById('enBtn').classList.toggle('active',v==='en');renderFeatures()}
+function logout(){toggleDrawer(false);document.getElementById('home').classList.add('hidden');document.getElementById('bottomNav').classList.add('hidden');document.getElementById('login').classList.remove('hidden')}
+function navHome(){window.scrollTo({top:0,behavior:'smooth'})}
+function loadWeather(){showSimple('7-Day Weather Forecast','Live weather API has not been connected yet. Connect Open-Meteo or your weather provider through the backend to show current conditions and forecast.')}
+renderFeatures();
+renderLiveUpdates();
+</script></body></html>
